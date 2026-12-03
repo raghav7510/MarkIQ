@@ -1,6 +1,5 @@
-"""Market dashboard: Smart Money (every F&O stock and the three indices, live) on top and the
-Sector Map (sectors, the stocks inside, one stock up close) below, on one page.
-Run ./run.sh, then open http://localhost:8810.
+"""Markiq — local-first Indian equities research dashboard.
+Smart Money, Sector Map and Swing Lab run together on http://localhost:8810.
 
 Two data engines run side by side: sm/ (the Smart Money tape) and sx/ (the Sector Map)."""
 import json
@@ -476,5 +475,5 @@ def boot():
 
 if __name__ == "__main__":
     boot()
-    print(f"Market LAB: http://localhost:{PORT}", flush=True)
+    print(f"Markiq is running: http://localhost:{PORT}", flush=True)
     ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
